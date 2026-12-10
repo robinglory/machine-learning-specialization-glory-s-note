@@ -59,7 +59,7 @@ $$b = b - \alpha \frac{\partial J(w,b)}{\partial b}$$
 
 ##  လက်ရေးမှတ်စုများ (Handwritten Notes)
 
-*  **[Week 1 Handwritten Notes (PDF)](./handwritten_notes/Week1_Notes.pdf)** *(သင်၏ PDF ဖိုင်အမည်နှင့် လမ်းကြောင်းအတိုင်း ပြန်ညှိပေးပါ)*
+*  **[Week 1 Handwritten Notes (PDF)](Week1_Notes.pdf)** *(သင်၏ PDF ဖိုင်အမည်နှင့် လမ်းကြောင်းအတိုင်း ပြန်ညှိပေးပါ)*
 
 ---
 
