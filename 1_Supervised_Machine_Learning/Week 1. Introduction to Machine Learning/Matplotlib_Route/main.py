@@ -13,3 +13,20 @@ import numpy as np
 # plt.ylabel('Population')
 # plt.title('Most Populous Ethnic Groups in Myanmar')
 # plt.show()
+
+#### Plot Customization
+x = np.array([2023, 2024, 2025, 2026, 2027])
+y = np.array([15, 22, 43, 22, 40])
+y2 = np.array([10, 50, 15, 74, 14])
+y3 = np.array([5, 40, 65, 20, 85])
+
+plt.plot(x, y, marker='o', markersize=10, markerfacecolor='yellow',
+         markeredgecolor='red', linewidth=2, color='green')
+plt.plot(x, y2, marker='s', markersize=10, markerfacecolor='blue',
+         markeredgecolor='black', linewidth=2, color='purple')
+plt.plot(x, y3, marker='^', markersize=10, markerfacecolor='orange',
+         markeredgecolor='brown', linewidth=2, color='pink')
+plt.xlabel('Year')
+plt.ylabel('Value')
+plt.title('Customized Plot')
+plt.show()
