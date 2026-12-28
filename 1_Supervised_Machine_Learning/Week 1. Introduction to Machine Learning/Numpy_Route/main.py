@@ -138,32 +138,44 @@ import numpy as np
 
 #### Filtering
 ## Filtering = selecting elements from an array based on some condition.
+# import numpy as np
+
+# ages = np.array([[5, 10, 15, 20, 25, 30, 35, 40], 
+#                  [45, 50, 55, 60, 65, 70, 75, 80], 
+#                  [85, 90, 95, 100, 105, 110, 115, 120], 
+#                  [125, 130, 135, 140, 145, 150, 155, 160], 
+#                  [165, 170, 175, 180, 185, 190, 195, 200], 
+#                  [205, 210, 215, 220, 225, 230, 235, 240], 
+#                  [245, 250, 255, 260, 265, 270, 275, 280], 
+#                  [285, 290, 295, 300, 305, 310, 315 ,320]])
+
+
+# # teenagers = ages[ages <18]
+# # print(teenagers) # output the ages of teenagers
+
+# # adults = ages[(ages < 18) | (ages <= 60)]
+# # print(adults) # output the ages of adults
+
+# # seniors = ages[ages >= 65]
+# # print(seniors) # output the ages of seniors
+
+# # evens = ages[ages % 2 == 0]
+# # print(evens) # output the even ages
+
+# # odds = ages[ages % 2 != 0]
+# # print(odds) # output the odd ages
+
+# adults = np.where(ages >= 18, ages, 0) # output the ages of adults and replace the ages of teenagers with 0
+# print(adults)
+
+#### Random Numbers
 import numpy as np
+# rng = np.random.default_rng()
+# print(rng.integers(low = 1, high = 101, size= (3,2))) # output the random integers between 1 and 100 in a 3x2 array
+# np.random.seed(seed=1)
+# print(np.random.uniform(low = -1, high = 1, size = 3)) # output the random floats between -1 and 1 in a 1x3 array
 
-ages = np.array([[5, 10, 15, 20, 25, 30, 35, 40], 
-                 [45, 50, 55, 60, 65, 70, 75, 80], 
-                 [85, 90, 95, 100, 105, 110, 115, 120], 
-                 [125, 130, 135, 140, 145, 150, 155, 160], 
-                 [165, 170, 175, 180, 185, 190, 195, 200], 
-                 [205, 210, 215, 220, 225, 230, 235, 240], 
-                 [245, 250, 255, 260, 265, 270, 275, 280], 
-                 [285, 290, 295, 300, 305, 310, 315 ,320]])
+rng =np.random.default_rng()
 
-
-# teenagers = ages[ages <18]
-# print(teenagers) # output the ages of teenagers
-
-# adults = ages[(ages < 18) | (ages <= 60)]
-# print(adults) # output the ages of adults
-
-# seniors = ages[ages >= 65]
-# print(seniors) # output the ages of seniors
-
-# evens = ages[ages % 2 == 0]
-# print(evens) # output the even ages
-
-# odds = ages[ages % 2 != 0]
-# print(odds) # output the odd ages
-
-adults = np.where(ages >= 18, ages, 0) # output the ages of adults and replace the ages of teenagers with 0
-print(adults)
+people = np.array(["👦🏻","👩🏽‍🦱","👨🏿‍🦳","👩🏼‍🦰","👨🏽‍🦱","👩🏾‍🦳","👨🏻‍🦰","👩🏿‍🦱", "👩🏿‍🦰","👨🏾‍🦳","👩🏼‍🦱","👨🏿‍🦰","👩🏽‍🦳","👨🏻‍🦱","👩🏾‍🦰","👨🏼‍🦳"])
+print(rng.choice(people, size = (4,4))) # output the random people in a 4x4 array
