@@ -21,14 +21,26 @@ y = np.array([15, 22, 43, 22, 40])
 y2 = np.array([10, 50, 15, 74, 14])
 y3 = np.array([5, 40, 65, 20, 85])
 
-plt.plot(x, y, marker='o', markersize=10, markerfacecolor='yellow',
+plt.xticks(x)
+
+plt.tick_params(axis='both', color = 'blue')
+
+plt.plot(x, y, marker='o', markersize=5, markerfacecolor='yellow',
          markeredgecolor='red', linewidth=2, color='green')
-plt.plot(x, y2, marker='s', markersize=10, markerfacecolor='blue',
+
+plt.plot(x, y2, marker='o', markersize=5, markerfacecolor='blue',
          markeredgecolor='black', linewidth=2, color='purple')
-plt.plot(x, y3, marker='^', markersize=10, markerfacecolor='orange',
+
+plt.plot(x, y3, marker='o', markersize=5, markerfacecolor='orange',
          markeredgecolor='brown', linewidth=2, color='pink')
-plt.xlabel('Year')
-plt.ylabel('Value')
-plt.title('Customized Plot')
+
+
+plt.xlabel('Years', fontsize = 15, color = 'black', fontweight = 'bold', fontfamily = 'serif')
+plt.ylabel('Values', fontsize = 15, color = 'black', fontweight = 'bold', fontfamily = 'serif')
+plt.title('Class Size Plot', fontsize = 25,
+               color = 'skyblue', fontweight = 'bold', fontfamily = 'serif')
+
+
+
 plt.show()
 
