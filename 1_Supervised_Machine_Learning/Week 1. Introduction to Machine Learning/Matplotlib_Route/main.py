@@ -86,13 +86,14 @@ import numpy as np
 ## Pie chart
 # piechart = visualize the distribution of different engineering majors in a university using a pie chart.
 
-categories = ['Civil Engineering', 'Mechanical Engineering', 'Electrical Engineering', 'Computer Engineering', 'Chemical Engineering', 'Mechatronics Engineering', 'Environmental Engineering', 'Biomedical Engineering']
-students =  np.array([225, 152,321,241, 198, 175, 142, 98])
+# categories = ['Civil Engineering', 'Mechanical Engineering', 'Electrical Engineering', 'Computer Engineering', 'Chemical Engineering', 'Mechatronics Engineering', 'Environmental Engineering', 'Biomedical Engineering']
+# students =  np.array([225, 152,321,241, 198, 175, 142, 98])
 
-colors =  ['purple', 'red', 'yellow', 'brown', 'orange', 'blue', 'green', 'teal']
-plt.pie(students, labels = categories, 
-        autopct='%1.1f%%', colors=colors,
-        explode=[0.1,0.1,0,0,0,0,0.1,0.2], shadow=True,
-        startangle= 0)
-plt.title("West Yangon Technological University")
-plt.show()
+# colors =  ['purple', 'red', 'yellow', 'brown', 'orange', 'blue', 'green', 'teal']
+# plt.pie(students, labels = categories, 
+#         autopct='%1.1f%%', colors=colors,
+#         explode=[0.1,0.1,0,0,0,0,0.1,0.2], shadow=True,
+#         startangle= 0)
+# plt.title("West Yangon Technological University")
+# plt.show()
+
