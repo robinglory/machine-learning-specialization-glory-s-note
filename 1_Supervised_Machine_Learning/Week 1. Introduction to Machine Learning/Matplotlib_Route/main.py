@@ -70,16 +70,29 @@ import numpy as np
 ## Bar chart
 # barchart = compare the population of different ethnic groups in Myanmar using a bar chart.
 
-categories = ['Kachin', 'Kayah', 'Kayin', 'Chin', 'Bamar', 'Mon', 'Rakhine', 'Shan']
-population = np.array([1502557, 252151, 1416161, 1661515, 4719127, 1515151, 362981, 657892])
+# categories = ['Kachin', 'Kayah', 'Kayin', 'Chin', 'Bamar', 'Mon', 'Rakhine', 'Shan']
+# population = np.array([1502557, 252151, 1416161, 1661515, 4719127, 1515151, 362981, 657892])
 
-plt.bar(categories, population, color=['red', 'blue', 'green', 'orange', 'purple', 'brown', 'pink', 'gray'], alpha=0.7)
+# plt.bar(categories, population, color=['red', 'blue', 'green', 'orange', 'purple', 'brown', 'pink', 'gray'], alpha=0.7)
 
-plt.yticks(np.arange(0, 8000000, 1000000))
-plt.xticks(rotation=45)
+# plt.yticks(np.arange(0, 8000000, 1000000))
+# plt.xticks(rotation=45)
 
-plt.title('Population of Different Ethnic Groups in Myanmar', fontsize=16, color='blue', fontweight='bold')
-plt.xlabel('Ethnic Groups', fontsize=14, color='black', fontweight='bold')
-plt.ylabel('Population', fontsize=14, color='black', fontweight='bold')
+# plt.title('Population of Different Ethnic Groups in Myanmar', fontsize=16, color='blue', fontweight='bold')
+# plt.xlabel('Ethnic Groups', fontsize=14, color='black', fontweight='bold')
+# plt.ylabel('Population', fontsize=14, color='black', fontweight='bold')
+# plt.show()
+
+## Pie chart
+# piechart = visualize the distribution of different engineering majors in a university using a pie chart.
+
+categories = ['Civil Engineering', 'Mechanical Engineering', 'Electrical Engineering', 'Computer Engineering', 'Chemical Engineering', 'Mechatronics Engineering', 'Environmental Engineering', 'Biomedical Engineering']
+students =  np.array([225, 152,321,241, 198, 175, 142, 98])
+
+colors =  ['purple', 'red', 'yellow', 'brown', 'orange', 'blue', 'green', 'teal']
+plt.pie(students, labels = categories, 
+        autopct='%1.1f%%', colors=colors,
+        explode=[0.1,0.1,0,0,0,0,0.1,0.2], shadow=True,
+        startangle= 0)
+plt.title("West Yangon Technological University")
 plt.show()
-
