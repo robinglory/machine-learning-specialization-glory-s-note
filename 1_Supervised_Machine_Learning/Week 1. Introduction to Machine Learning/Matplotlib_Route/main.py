@@ -47,23 +47,39 @@ import numpy as np
 ### grid
 #gird() =  Helps make the plot more readable by adding a grid to the background of the plot. It can be customized in terms of color, line style, and width.
 
-x = [1, 2, 3, 4, 5]
-# x2 = [23, 45, 67, 89, 100]
-# x3 = [12, 34, 56, 78, 90]
-y = [2, 4, 6, 8, 10]
-# y2 = [1, 3, 5, 7, 9]
-# y3 = [7, 42, 23, 56, 89]
-# y4 = [16, 13, 45, 67, 89]
-# y5 = [19,55, 33, 77, 99]
+# x = [1, 2, 3, 4, 5]
+# # x2 = [23, 45, 67, 89, 100]
+# # x3 = [12, 34, 56, 78, 90]
+# y = [2, 4, 6, 8, 10]
+# # y2 = [1, 3, 5, 7, 9]
+# # y3 = [7, 42, 23, 56, 89]
+# # y4 = [16, 13, 45, 67, 89]
+# # y5 = [19,55, 33, 77, 99]
 
-plt.grid(axis = 'both', color = 'gray', linewidth = 0.5, linestyle = '--', alpha = 0.7)
+# plt.grid(axis = 'both', color = 'gray', linewidth = 0.5, linestyle = '--', alpha = 0.7)
 
-plt.plot(x,y)
-# plt.plot(x2,y2)
-# plt.plot(x3,y3)
-# plt.plot(x,y4)
-# plt.plot(x2,y5)
-# plt.plot(x3,y5)
+# plt.plot(x,y)
+# # plt.plot(x2,y2)
+# # plt.plot(x3,y3)
+# # plt.plot(x,y4)
+# # plt.plot(x2,y5)
+# # plt.plot(x3,y5)
+# plt.show()
+
+
+## Bar chart
+# barchart = compare the population of different ethnic groups in Myanmar using a bar chart.
+
+categories = ['Kachin', 'Kayah', 'Kayin', 'Chin', 'Bamar', 'Mon', 'Rakhine', 'Shan']
+population = np.array([1502557, 252151, 1416161, 1661515, 4719127, 1515151, 362981, 657892])
+
+plt.bar(categories, population, color=['red', 'blue', 'green', 'orange', 'purple', 'brown', 'pink', 'gray'], alpha=0.7)
+
+plt.yticks(np.arange(0, 8000000, 1000000))
+plt.xticks(rotation=45)
+
+plt.title('Population of Different Ethnic Groups in Myanmar', fontsize=16, color='blue', fontweight='bold')
+plt.xlabel('Ethnic Groups', fontsize=14, color='black', fontweight='bold')
+plt.ylabel('Population', fontsize=14, color='black', fontweight='bold')
 plt.show()
-
 
