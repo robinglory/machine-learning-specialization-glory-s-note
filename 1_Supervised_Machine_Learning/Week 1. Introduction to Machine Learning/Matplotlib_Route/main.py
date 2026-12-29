@@ -15,6 +15,7 @@ import numpy as np
 # plt.show()
 
 #### Plot Customization
+## Labels, Title
 x = np.array([2023, 2024, 2025, 2026, 2027])
 y = np.array([15, 22, 43, 22, 40])
 y2 = np.array([10, 50, 15, 74, 14])
@@ -30,3 +31,4 @@ plt.xlabel('Year')
 plt.ylabel('Value')
 plt.title('Customized Plot')
 plt.show()
+
