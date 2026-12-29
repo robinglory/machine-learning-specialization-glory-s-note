@@ -16,31 +16,54 @@ import numpy as np
 
 #### Plot Customization
 ## Labels, Title
-x = np.array([2023, 2024, 2025, 2026, 2027])
-y = np.array([15, 22, 43, 22, 40])
-y2 = np.array([10, 50, 15, 74, 14])
-y3 = np.array([5, 40, 65, 20, 85])
+# x = np.array([2023, 2024, 2025, 2026, 2027])
+# y = np.array([15, 22, 43, 22, 40])
+# y2 = np.array([10, 50, 15, 74, 14])
+# y3 = np.array([5, 40, 65, 20, 85])
 
-plt.xticks(x)
+# plt.xticks(x)
 
-plt.tick_params(axis='both', color = 'blue')
+# plt.tick_params(axis='both', color = 'blue')
 
-plt.plot(x, y, marker='o', markersize=5, markerfacecolor='yellow',
-         markeredgecolor='red', linewidth=2, color='green')
+# plt.plot(x, y, marker='o', markersize=5, markerfacecolor='yellow',
+#          markeredgecolor='red', linewidth=2, color='green')
 
-plt.plot(x, y2, marker='o', markersize=5, markerfacecolor='blue',
-         markeredgecolor='black', linewidth=2, color='purple')
+# plt.plot(x, y2, marker='o', markersize=5, markerfacecolor='blue',
+#          markeredgecolor='black', linewidth=2, color='purple')
 
-plt.plot(x, y3, marker='o', markersize=5, markerfacecolor='orange',
-         markeredgecolor='brown', linewidth=2, color='pink')
-
-
-plt.xlabel('Years', fontsize = 15, color = 'black', fontweight = 'bold', fontfamily = 'serif')
-plt.ylabel('Values', fontsize = 15, color = 'black', fontweight = 'bold', fontfamily = 'serif')
-plt.title('Class Size Plot', fontsize = 25,
-               color = 'skyblue', fontweight = 'bold', fontfamily = 'serif')
+# plt.plot(x, y3, marker='o', markersize=5, markerfacecolor='orange',
+#          markeredgecolor='brown', linewidth=2, color='pink')
 
 
+# plt.xlabel('Years', fontsize = 15, color = 'black', fontweight = 'bold', fontfamily = 'serif')
+# plt.ylabel('Values', fontsize = 15, color = 'black', fontweight = 'bold', fontfamily = 'serif')
+# plt.title('Class Size Plot', fontsize = 25,
+#                color = 'skyblue', fontweight = 'bold', fontfamily = 'serif')
 
+
+
+# plt.show()
+
+### grid
+#gird() =  Helps make the plot more readable by adding a grid to the background of the plot. It can be customized in terms of color, line style, and width.
+
+x = [1, 2, 3, 4, 5]
+# x2 = [23, 45, 67, 89, 100]
+# x3 = [12, 34, 56, 78, 90]
+y = [2, 4, 6, 8, 10]
+# y2 = [1, 3, 5, 7, 9]
+# y3 = [7, 42, 23, 56, 89]
+# y4 = [16, 13, 45, 67, 89]
+# y5 = [19,55, 33, 77, 99]
+
+plt.grid(axis = 'both', color = 'gray', linewidth = 0.5, linestyle = '--', alpha = 0.7)
+
+plt.plot(x,y)
+# plt.plot(x2,y2)
+# plt.plot(x3,y3)
+# plt.plot(x,y4)
+# plt.plot(x2,y5)
+# plt.plot(x3,y5)
 plt.show()
+
 
