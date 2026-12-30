@@ -97,3 +97,21 @@ import numpy as np
 # plt.title("West Yangon Technological University")
 # plt.show()
 
+### Scatter Graphs
+
+# Scatter Graphos = Shows the relationships between the two variables!!
+x = np.array([0, 2,1,3,4,5,3,7,7,8]) # Hours studied
+y = np.array([55,80, 60 , 90 , 100, 110, 55, 115 , 100 , 120 ]) # Grades
+
+
+x2 = np.array([2, 4,2,5,7,1,5,1,6,4]) # Hours studied
+y2 = np.array([25, 10, 50 , 40 , 10, 50, 95, 15 , 58 , 87 ]) # Grades
+
+plt.scatter(x, y, color="skyblue", alpha = 0.7 , s = 100, label = "Genius")
+plt.scatter(x2, y2, color="red", alpha = 0.7 , s = 100, label = "Idiots")
+
+plt.title ("Test Scores"),
+plt.xlabel("Hours Studied")
+plt.ylabel("Grade")
+plt.legend()
+plt.show()
