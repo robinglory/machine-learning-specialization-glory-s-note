@@ -118,13 +118,36 @@ import numpy as np
 
 ### Histogram
 
-np.random.seed(42)
+# np.random.seed(42)
 
-scores = np.random.normal(loc=60, scale=5, size=120)
-scores = np.clip(scores, 0, 100)
+# scores = np.random.normal(loc=60, scale=5, size=120)
+# scores = np.clip(scores, 0, 100)
 
-plt.hist(scores, bins=10, color="lightgreen", edgecolor="black")
-plt.title("Exam Scores")
-plt.xlabel("Score")
-plt.ylabel("Number of Students")
+# plt.hist(scores, bins=10, color="lightgreen", edgecolor="black")
+# plt.title("Exam Scores")
+# plt.xlabel("Score")
+# plt.ylabel("Number of Students")
+# plt.show()
+
+## pandas and matplotlibe
+import pandas as pd
+
+try:
+    df = pd.read_csv("data.csv")
+    print("Loaded data.csv successfully! Rows:", len(df))
+except FileNotFoundError:
+    print("data.csv မတွေ့သေးလို့ ဗီဒီယိုထဲက Type1 တန်ဖိုး ၄ မျိုးနဲ့ partial demo DataFrame သုံးထားပါတယ်။")
+    demo_types = ["Water"] * 28 + ["Normal"] * 22 + ["Poison"] * 14 + ["Fire"] * 12
+    df = pd.DataFrame({"Type1": demo_types})
+
+
+type_count = df["Type1"].value_counts(ascending=True)
+print("\nType counts:")
+print(type_count)
+
+plt.barh(type_count.index, type_count.values, color="#03dffc", edgecolor="black")
+plt.title("Number of Pokémon by Primary Type")
+plt.xlabel("Count")
+plt.ylabel("Type")
+plt.tight_layout()
 plt.show()
